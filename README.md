@@ -1,6 +1,5 @@
-# xenofearz
-Xenofearz Research Project: 32bit Deterministic Tick-Engine Mapping and Disc Re-Authoring Suite
 # Xenofearz Research Project: 32bit Deterministic Tick-Engine Mapping and Disc Re-Authoring Suite
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/d6ac3b92-0079-4fe7-8c91-25a1df70f1b2" />
 
 ### Xenogears (NTSC-U Disc 1 & Disc 2) — Clean-Room Binary Deconstruction, Whitesheets & Reauthoring Suite Status Report
 
