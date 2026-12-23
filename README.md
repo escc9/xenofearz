@@ -5,7 +5,30 @@
 
 Following up on the recent discussion around clean-room preservation and Disc 2 tooling, this is a full technical status update on my **Xenogears NTSC-U (`SLUS_006.64` / `SLUS_006.69`)** binary research and non-destructive reauthoring suite. Everything here is strictly clean-room specification, static disassembly, and Python stdlib tooling—no copyrighted game assets, no redistributed ROMs, and every finding is tracked against hard local verification rather than guesswork.
 
----
+Xenogears Disc 2 Restoration & Xenofearz — Holiday Progress Update
+Plaintext
+Purist Edition (Disc 2 Restoration)   [███████████████░░░░░] 75%
+Experimental Edition (Xenofearz)      [████████████░░░░░░░░] 60%
+Quick year-end update on where both editions stand heading into the holidays.
+
+This project is being built as a dual-edition PlayStation 1 patch suite—designed to apply cleanly to original retail discs while respecting real PS1 hardware limits, keeping the original soundtrack intact, and maintaining the stock disc footprint.
+
+Purist Edition — 75% Complete
+The Purist Edition focuses on turning major summarized and narrated stretches into playable, explorable chapters while respecting the original story, pacing, and tone.
+
+What's done: The Disc 1 lead-in and the bulk of the planned Disc 2 playable arcs are now built, linked together, and passing automated stability, loading, and visual checks. Save-point and progression continuity across the new stretches is working cleanly.
+
+What's left: Finishing a quick polish pass on a handful of transitions and party-lock moments, building out the final endgame stretch, and running full start-to-finish human playtesting.
+
+Experimental Edition (Xenofearz) — 60% Complete
+Xenofearz is a darker, alternate-tone companion edition built alongside the Purist release for veteran players who want a fresh, uncanny take on the world after a classic run.
+
+What's done: The shared edition-picker framework, custom mood palettes, and structural staging across the main playable arcs are wired up and building alongside the Purist branch.
+
+What's left: Locking down the remaining edition-specific dialogue/event overrides, wrapping up the endgame chapters, and tuning atmosphere and pacing during playtesting.
+
+Next Up: Holiday Playtest Pass
+We are holding off on public media and screenshots until after a full hands-on playtest pass over the holiday break. The focus over the next several days is playing straight through the current builds like a regular player—checking pacing, visual feel, save/resume reliability, and transitions—before moving into the final endgame push.
 
 ## 1. Core Executable, Boot & Engine Architecture (Verified)
 
