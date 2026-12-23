@@ -30,9 +30,6 @@ A darker, alternate-tone companion edition built alongside the Purist release fo
 * **Done:** The shared edition-picker framework, custom mood palettes, and structural staging across the main playable arcs are wired up and building alongside the Purist branch.
 * **Remaining:** Locking down the remaining edition-specific dialogue/event overrides, wrapping up the endgame chapters, and tuning atmosphere and pacing during playtesting.
 
-### Next Up: Holiday Playtest Pass
-We are holding off on public media and screenshots until after a full hands-on playtest pass over the holiday break. The focus is playing straight through the current builds like a regular player—checking pacing, visual feel, save/resume reliability, and transitions—before moving into the final endgame push.
-
 ### VRAM Snapshot Gallery
 <p align="center">
   <img width="320" height="216" alt="frame_3650" src="https://github.com/user-attachments/assets/95db8e1a-e168-4ecd-a89d-45522eacd2fd" />
