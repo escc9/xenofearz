@@ -39,6 +39,9 @@ We are holding off on public media and screenshots until after a full hands-on p
   <img width="320" height="216" alt="frame_3470" src="https://github.com/user-attachments/assets/f13a058a-f145-4873-aeb5-287c1f3ce6d8" />
   <img width="320" height="216" alt="frame_3650" src="https://github.com/user-attachments/assets/c8148df0-8c2f-4503-ab2e-f0432965ec88" />
   <img width="320" height="216" alt="frame_3470" src="https://github.com/user-attachments/assets/28eb08c1-ab41-4451-a3a0-1fada37aaf06" />
+  <img width="320" height="216" alt="h1_d1_slot_732_final" src="https://github.com/user-attachments/assets/50d56c63-c3ce-499c-ac5d-738b5b683e77" />
+<img width="320" height="216" alt="h1_d1_carry_loaded" src="https://github.com/user-attachments/assets/26dcc861-d551-4352-bea1-906b6357fbfe" />
+
 </p>
 
 ---
