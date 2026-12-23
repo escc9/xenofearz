@@ -32,6 +32,13 @@ What's left: Locking down the remaining edition-specific dialogue/event override
 Next Up: Holiday Playtest Pass
 We are holding off on public media and screenshots until after a full hands-on playtest pass over the holiday break. The focus over the next several days is playing straight through the current builds like a regular player—checking pacing, visual feel, save/resume reliability, and transitions—before moving into the final endgame push.
 
+VRAM Snapshot Gallery: 
+<img width="320" height="216" alt="frame_3650" src="https://github.com/user-attachments/assets/95db8e1a-e168-4ecd-a89d-45522eacd2fd" />
+<img width="320" height="216" alt="frame_3470" src="https://github.com/user-attachments/assets/f13a058a-f145-4873-aeb5-287c1f3ce6d8" />
+<img width="320" height="216" alt="frame_3650" src="https://github.com/user-attachments/assets/c8148df0-8c2f-4503-ab2e-f0432965ec88" />
+<img width="320" height="216" alt="frame_3470" src="https://github.com/user-attachments/assets/28eb08c1-ab41-4451-a3a0-1fada37aaf06" />
+
+
 ## 1. Core Executable, Boot & Engine Architecture (Verified)
 
 The biggest early hurdle was auditing PS-X EXE virtual-to-file offset mapping (`file_offset = (vaddr - 0x80010000) + 0x800`) and proving exact executable parity across both discs:
