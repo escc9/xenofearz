@@ -6,9 +6,11 @@
 Following up on the recent discussion around clean-room preservation and Disc 2 tooling, this is a full technical status update on my **Xenogears NTSC-U (`SLUS_006.64` / `SLUS_006.69`)** binary research and non-destructive reauthoring suite. Everything here is strictly clean-room specification, static disassembly, and Python stdlib tooling—no copyrighted game assets, no redistributed ROMs, and every finding is tracked against hard local verification rather than guesswork.
 
 Xenogears Disc 2 Restoration & Xenofearz — Holiday Progress Update
-Plaintext
+
 Purist Edition (Disc 2 Restoration)   [███████████████░░░░░] 75%
+
 Experimental Edition (Xenofearz)      [████████████░░░░░░░░] 60%
+
 Quick year-end update on where both editions stand heading into the holidays.
 
 This project is being built as a dual-edition PlayStation 1 patch suite—designed to apply cleanly to original retail discs while respecting real PS1 hardware limits, keeping the original soundtrack intact, and maintaining the stock disc footprint.
