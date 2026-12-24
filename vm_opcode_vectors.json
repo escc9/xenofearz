@@ -1,0 +1,119 @@
+{
+  "schema": "xenogears-vm-synthetic-v1",
+  "date": "2026-12-14",
+  "notes": "Clean-room synthetic mini-VM control-flow vectors (not retail opcodes). Validates deterministic step semantics used for WS-H handoff.",
+  "cases": [
+    {
+      "name": "linear_add",
+      "program": [
+        [
+          "PUSH",
+          2
+        ],
+        [
+          "PUSH",
+          3
+        ],
+        [
+          "ADD"
+        ],
+        [
+          "HALT"
+        ]
+      ],
+      "expect_stack": [
+        5
+      ],
+      "expect_pc": 4
+    },
+    {
+      "name": "jump",
+      "program": [
+        [
+          "JMP",
+          3
+        ],
+        [
+          "PUSH",
+          9
+        ],
+        [
+          "HALT"
+        ],
+        [
+          "PUSH",
+          1
+        ],
+        [
+          "HALT"
+        ]
+      ],
+      "expect_stack": [
+        1
+      ],
+      "expect_pc": 5
+    },
+    {
+      "name": "cjump_taken",
+      "program": [
+        [
+          "PUSH",
+          1
+        ],
+        [
+          "CJMP",
+          4
+        ],
+        [
+          "PUSH",
+          7
+        ],
+        [
+          "HALT"
+        ],
+        [
+          "PUSH",
+          2
+        ],
+        [
+          "HALT"
+        ]
+      ],
+      "expect_stack": [
+        2
+      ],
+      "expect_pc": 6
+    },
+    {
+      "name": "cjump_not_taken",
+      "program": [
+        [
+          "PUSH",
+          0
+        ],
+        [
+          "CJMP",
+          4
+        ],
+        [
+          "PUSH",
+          7
+        ],
+        [
+          "HALT"
+        ],
+        [
+          "PUSH",
+          2
+        ],
+        [
+          "HALT"
+        ]
+      ],
+      "expect_stack": [
+        7
+      ],
+      "expect_pc": 4
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "schema": "xenogears-whitesheet-test-vectors-v1",
+  "date": "2026-12-14",
+  "notes": "Deterministic decode vectors derived from verified staged-ROM directory table. No copyrighted assets.",
+  "dir_entry_decode": [
+    {
+      "disc": "disc1",
+      "index": 20,
+      "bytes_hex": "3da80100000000",
+      "expected": {
+        "lba": 108605,
+        "size_u32": 0,
+        "kind": "dir_or_container_marker"
+      }
+    },
+    {
+      "disc": "disc1",
+      "index": 21,
+      "bytes_hex": "3da80143000000",
+      "expected": {
+        "lba": 108605,
+        "size_u32": 67,
+        "kind": "file_or_stream"
+      }
+    },
+    {
+      "disc": "disc1",
+      "index": 22,
+      "bytes_hex": "3ea80100a00400",
+      "expected": {
+        "lba": 108606,
+        "size_u32": 303104,
+        "kind": "file_or_stream"
+      }
+    },
+    {
+      "disc": "disc1",
+      "index": 0,
+      "bytes_hex": "290000efffffff",
+      "expected": {
+        "lba": 41,
+        "size_u32": 4294967279,
+        "kind": "sentinel_or_flag"
+      }
+    },
+    {
+      "disc": "disc1",
+      "index": 30,
+      "bytes_hex": "00000000000000",
+      "expected": {
+        "lba": 0,
+        "size_u32": 0,
+        "kind": "empty_slot"
+      }
+    },
+    {
+      "disc": "disc2",
+      "index": 15,
+      "bytes_hex": "75a30200000000",
+      "expected": {
+        "lba": 172917,
+        "size_u32": 0,
+        "kind": "dir_or_container_marker"
+      }
+    },
+    {
+      "disc": "disc2",
+      "index": 16,
+      "bytes_hex": "75a30243000000",
+      "expected": {
+        "lba": 172917,
+        "size_u32": 67,
+        "kind": "file_or_stream"
+      }
+    },
+    {
+      "disc": "disc2",
+      "index": 17,
+      "bytes_hex": "76a30200a00400",
+      "expected": {
+        "lba": 172918,
+        "size_u32": 303104,
+        "kind": "file_or_stream"
+      }
+    },
+    {
+      "disc": "disc2",
+      "index": 0,
+      "bytes_hex": "290000f4ffffff",
+      "expected": {
+        "lba": 41,
+        "size_u32": 4294967284,
+        "kind": "sentinel_or_flag"
+      }
+    },
+    {
+      "disc": "disc2",
+      "index": 25,
+      "bytes_hex": "00000000000000",
+      "expected": {
+        "lba": 0,
+        "size_u32": 0,
+        "kind": "empty_slot"
+      }
+    }
+  ],
+  "lba_to_offset": [
+    {
+      "lba": 108605,
+      "sector_size": 2352,
+      "expected_byte_offset": 255438960,
+      "expected_user_offset": 255438984
+    },
+    {
+      "lba": 172917,
+      "sector_size": 2352,
+      "expected_byte_offset": 406700784,
+      "expected_user_offset": 406700808
+    }
+  ],
+  "gap_classification": {
+    "disc1": [
+      {
+        "start": 24,
+        "end": 41,
+        "sectors": 17,
+        "class": "dir_table_system_meta_overlap"
+      },
+      {
+        "start": 305436,
+        "end": 305586,
+        "sectors": 150,
+        "class": "zero_leadout_padding"
+      }
+    ],
+    "disc2": [
+      {
+        "start": 24,
+        "end": 41,
+        "sectors": 17,
+        "class": "dir_table_system_meta_overlap"
+      },
+      {
+        "start": 292665,
+        "end": 292815,
+        "sectors": 150,
+        "class": "zero_leadout_padding"
+      }
+    ]
+  },
+  "vm_opcode_decode": [],
+  "decompression_roundtrip": []
+}

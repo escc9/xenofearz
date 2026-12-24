@@ -1,0 +1,20 @@
+{
+  "schema": "xenogears-lz-v1",
+  "date": "2026-12-14",
+  "format": "xeno_output_history_lzss",
+  "notes": "Clean-room synthetic vectors for documented Xenogears output-history LZSS (LSB-first control; bit=0 literal, bit=1 backref; distance=lo|((hi&0xF)<<8); length=(hi>>4)+3; bytewise copy from output history, overlap allowed). Format corroborated by xenogears-recomp field doc (external, [Inferred-External]) and by local decode of Disc1 idx28/idx47 to declared target sizes [Verified-local]. NOT a ROM dump.",
+  "cases": [
+    {
+      "name": "literals_only_5",
+      "target_size": 5,
+      "encoded_hex": "004142434445",
+      "expected_hex": "4142434445"
+    },
+    {
+      "name": "literal_then_backref_overlap",
+      "target_size": 7,
+      "encoded_hex": "084142430310",
+      "expected_hex": "41424341424341"
+    }
+  ]
+}

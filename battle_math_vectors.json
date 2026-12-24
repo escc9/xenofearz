@@ -1,0 +1,38 @@
+{
+  "schema": "xenogears-battle-math-synthetic-v1",
+  "date": "2026-12-14",
+  "notes": "Clean-room synthetic combat math/ATB vectors (NOT ROM-verified constants). Used to validate deterministic formula handoff style.",
+  "cases": [
+    {
+      "name": "atb_tick",
+      "formula": "atb_next=min(max, atb + speed*dt)",
+      "atb": 10,
+      "speed": 3,
+      "dt": 4,
+      "max": 100,
+      "expect": 22
+    },
+    {
+      "name": "damage_floor1",
+      "formula": "max(1, atk*2 - def)",
+      "atk": 5,
+      "def": 20,
+      "expect": 1
+    },
+    {
+      "name": "damage_normal",
+      "formula": "max(1, atk*2 - def)",
+      "atk": 30,
+      "def": 10,
+      "expect": 50
+    },
+    {
+      "name": "hit_clamp",
+      "formula": "clamp(base+acc-eva,5,95)",
+      "base": 75,
+      "acc": 10,
+      "eva": 3,
+      "expect": 82
+    }
+  ]
+}
