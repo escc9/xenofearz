@@ -1,8 +1,8 @@
 # Xenofearz Research Project
 **32-Bit Deterministic Tick-Engine Mapping & Non-Destructive Disc Re-Authoring Suite**
 
-<p align="center">
-  <img width="1344" height="756" alt="Xenofearz Research Project Banner" src="https://github.com/user-attachments/assets/d6ac3b92-0079-4fe7-8c91-25a1df70f1b2" />
+<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/001e9f82-62d8-4ad5-b710-853a99bdc721" />
+
 </p>
 
 ## Clean-Room Binary Deconstruction, Whitesheets & Re-Authoring Status Report
